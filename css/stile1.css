@@ -81,10 +81,12 @@ nav {
 }
 
 .testo-intro {
-    text-align: center; /* Testo centrato */
-    margin-top: 15px; /* Spazio sopra */
-    font-size: 1.1rem; /* Dimensione del testo */
-    line-height: 1.6; /* Altezza delle righe */
+    text-align: center;       /* Testo centrato */
+    margin: 20px auto;        /* Spazio sopra e sotto, e centrato */
+    font-size: 1.1rem;        /* Dimensione del testo */
+    line-height: 1.6;         /* Altezza delle righe */
+    max-width: 900px;         /* Limita la larghezza del testo */
+    padding: 0 20px;          /* Spazio interno a sinistra e destra */
 }
 
 /* Card section */
@@ -286,3 +288,4 @@ form textarea {
 .form-box textarea {
     color: #0a2540; /* Blu molto scuro, ottima leggibilità */
 }
+
