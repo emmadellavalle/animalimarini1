@@ -1,0 +1,77 @@
+<!DOCTYPE html> <!-- dichiara il documento come HTML5 -->
+<html lang="it"> <!-- lingua impostata su italiano -->
+<head> <!-- sezione di configurazione e risorse della pagina -->
+  <meta charset="utf-8" /> <!-- set di caratteri UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" /> <!-- pagina responsiva su dispositivi mobili -->
+  <title>Form Contatti - Animali Marini</title> <!-- titolo mostrato nel browser -->
+
+  <!-- collegamento al foglio di stile principale, identificato da id="tema" -->
+  <link id="tema" rel="stylesheet" href="css/stile1.css">
+
+  <!-- importazione font Google "Poppins" con diversi pesi per i testi -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- file JavaScript esterno, gestisce cambio tema e script per il form -->
+  <script src="js/script.js" defer></script> <!-- defer = esecuzione dopo il caricamento della pagina -->
+</head>
+<body> <!-- corpo del documento, contiene i contenuti visibili -->
+
+  <!-- HEADER (stesso per tutte le pagine del sito) -->
+  <header>
+    <h1 class="titolo">Animali Marini</h1> <!-- titolo principale del sito -->
+
+    <nav> <!-- menu di navigazione -->
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li> <!-- link alla pagina iniziale -->
+        <li><a href="pag2.html">Delfino</a></li> <!-- link alla pagina del delfino -->
+        <li><a href="pag3.html">Polpo</a></li> <!-- link alla pagina del polpo -->
+        <li><a href="pag4.html">Tartaruga</a></li> <!-- link alla pagina della tartaruga -->
+        <li><a href="form.html" class="active">Form</a></li> <!-- link attivo, siamo già nel form -->
+      </ul>
+    </nav>
+
+    <div class="cambia-stile-container"> <!-- contenitore per il pulsante di cambio tema -->
+      <button type="button" onclick="cambiaStile()">Cambia stile</button> <!-- pulsante, chiama la funzione JS cambiaStile() -->
+    </div>
+  </header>
+
+  <!-- CONTENUTO PRINCIPALE DELLA PAGINA -->
+  <main class="contenuto-pagina">
+    
+    <h1 class="titolo-pagina">Dicci cosa ne pensi!</h1> <!-- titolo della pagina -->
+    <p class="testo form-intro"> <!-- paragrafo introduttivo del form -->
+        Hai domande, suggerimenti o commenti sul nostro progetto? Compila il form qui sotto!
+    </p>
+
+    <div class="form-box"> <!-- contenitore del form -->
+        <!-- form con evento onsubmit: richiama funzione saluta() e blocca invio automatico -->
+        <form onsubmit="saluta(); return false;"> <!-- return false impedisce il refresh -->
+            
+            <label for="nome">Nome:</label> <!-- etichetta per l'input nome -->
+            <input type="text" id="nome" name="nome" required> <!-- campo di testo obbligatorio -->
+            
+            <label>Animale preferito:</label> <!-- etichetta descrittiva per i checkbox -->
+            <div class="checkbox-group"> <!-- contenitore per i checkbox -->
+                <label><input type="checkbox" name="animale" value="Delfino"> Delfino</label> <!-- opzione Delfino -->
+                <label><input type="checkbox" name="animale" value="Polpo"> Polpo</label> <!-- opzione Polpo -->
+                <label><input type="checkbox" name="animale" value="Tartaruga"> Tartaruga</label> <!-- opzione Tartaruga -->
+            </div>
+
+            <label for="commento">Il tuo commento:</label> <!-- etichetta per la textarea -->
+            <textarea id="commento" name="commento" rows="5" placeholder="Scrivi qui..." required></textarea> <!-- area di testo con placeholder -->
+
+            <button type="submit" class="btn-form">Invia</button> <!-- pulsante di invio del form -->
+        </form>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    Progetto di Emma Della Valle <br> <!-- autore del progetto -->
+    Design della Comunicazione <br> <!-- corso o facoltà -->
+    A.A. 2024/2025 <!-- anno accademico -->
+  </footer>
+
+</body>
+</html>

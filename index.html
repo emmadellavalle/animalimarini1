@@ -1,0 +1,88 @@
+<!DOCTYPE html> <!-- Dichiarazione del tipo di documento HTML -->
+<html lang="it"> <!-- Lingua della pagina impostata su italiano -->
+<head> <!-- Inizio della sezione head, contiene meta-informazioni -->
+
+    <meta charset="UTF-8"> <!-- Imposta la codifica dei caratteri su UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Rende il layout responsive -->
+
+    <title>Animali Marini</title> <!-- Titolo della pagina visibile nella scheda del browser -->
+
+    <link id="tema" rel="stylesheet" href="css/stile1.css"> <!-- Collega il foglio di stile principale, ha un id per poterlo cambiare via JS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Ottimizza la connessione con Google Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!-- Necessario per caricare i font correttamente -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"> <!-- Importa il font "Poppins" -->
+
+    <script src="js/script.js" defer></script> <!-- Collega lo script JavaScript per l'interattività (caricato dopo il parsing della pagina) -->
+</head>
+
+<body> <!-- Inizio del corpo della pagina, visibile all'utente -->
+
+    <header> <!-- Sezione dell'intestazione: titolo, menu e pulsante stile -->
+        <h1 class="titolo">Animali Marini</h1> <!-- Titolo principale della pagina -->
+
+        <nav> <!-- Sezione di navigazione -->
+            <ul class="menu"> <!-- Lista del menu di navigazione -->
+                <li><a href="index.html">Home</a></li> <!-- Link alla pagina principale -->
+                <li><a href="pag2.html">Delfino</a></li> <!-- Link alla pagina del delfino -->
+                <li><a href="pag3.html">Polpo</a></li> <!-- Link alla pagina del polpo -->
+                <li><a href="pag4.html">Tartaruga</a></li> <!-- Link alla pagina della tartaruga -->
+                <li><a href="form.html">Form</a></li> <!-- Link alla pagina del form -->
+            </ul>
+        </nav>
+
+        <div class="cambia-stile-container"> <!-- Contenitore del pulsante per cambiare tema -->
+            <button onclick="cambiaStile()">Cambia stile</button> <!-- Pulsante che richiama la funzione JS "cambiaStile" -->
+        </div>
+    </header>
+
+    <main> <!-- Contenuto principale della pagina -->
+        <section class="intro"> <!-- Sezione introduttiva -->
+
+            <img src="im/mare.jpg" alt="Fondale marino colorato"> <!-- Immagine che rappresenta un fondale marino -->
+
+            <h2 class="sottotitolo">Esplora la biodiversità marina!</h2> <!-- Sottotitolo introduttivo -->
+
+            <p class="testo-intro"> <!-- Paragrafo descrittivo con testo introduttivo -->
+                Oggi conosceremo insieme tre specie emblematiche: 
+                <br>il delfino, noto per le sue complesse capacità cognitive e sociali; 
+                <br>il polpo, maestro di mimetismo e problem solving; 
+                <br>e la tartaruga marina, testimone vivente dell’evoluzione oceanica. 
+                <br><br>
+                Approfondisci habitat, adattamenti e comportamenti per comprendere il ruolo cruciale 
+                <br>di questi organismi negli ecosistemi marini.
+            </p>
+        </section>
+
+        <section class="card-container"> <!-- Sezione che contiene le 3 card -->
+
+            <div class="card"> <!-- Inizio card 1: Delfino -->
+                <img src="im/delfino.jpg" alt="Delfino che nuota"> <!-- Immagine della card del delfino -->
+                <h3>Delfino</h3> <!-- Titolo card -->
+                <p>Abile comunicatore, con un’intelligenza sorprendente.</p> <!-- Descrizione breve -->
+                <a class="btn" href="pag2.html">Scopri di più</a> <!-- Pulsante che porta alla pagina del delfino -->
+            </div>
+
+            <div class="card"> <!-- Inizio card 2: Polpo -->
+                <img src="im/polpo.jpg" alt="Polpo negli abissi"> <!-- Immagine del polpo -->
+                <h3>Polpo</h3> <!-- Titolo card -->
+                <p>Il maestro del mimetismo e delle strategie di fuga.</p> <!-- Descrizione breve -->
+                <a class="btn" href="pag3.html">Scopri di più</a> <!-- Pulsante pagina polpo -->
+            </div>
+
+            <div class="card"> <!-- Inizio card 3: Tartaruga Marina -->
+                <img src="im/tartaruga.jpg" alt="Tartaruga marina"> <!-- Immagine della tartaruga marina -->
+                <h3>Tartaruga marina</h3> <!-- Titolo card -->
+                <p>Testimone vivente dell’evoluzione oceanica.</p> <!-- Descrizione breve -->
+                <a class="btn" href="pag4.html">Scopri di più</a> <!-- Pulsante pagina tartaruga -->
+            </div>
+
+        </section>
+    </main>
+
+    <footer> <!-- Piè di pagina -->
+        <p>Progetto di Emma Della Valle<br>Design della Comunicazione<br>A.A. 2024/2025</p> <!-- Crediti -->
+    </footer>
+
+</body> <!-- Fine del corpo della pagina -->
+</html> <!-- Fine del documento HTML -->

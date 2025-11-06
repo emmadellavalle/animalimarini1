@@ -1,0 +1,291 @@
+/* Importa il font Poppins */
+body {
+    font-family: 'Poppins', sans-serif; /* Imposta il font principale */
+    margin: 0; /* Rimuove margini predefiniti */
+    padding: 0; /* Rimuove padding interno */
+    color: #e2e8f0; /* Testo grigio chiaro */
+    background-color: #042445; /* Sfondo blu scuro */
+}
+
+/* Header */
+header {
+    text-align: center; /* Centra il contenuto */
+    padding: 20px 20px 20px; /* Spaziatura interna */
+    background-color: #001638; /* Sfondo più scuro del body */
+}
+
+.titolo {
+    font-size: 3rem; /* Dimensione grande del titolo */
+    font-weight: 700; /* Grassetto */
+    color: white; /* Testo bianco */
+    margin: 0; /* Nessun margine esterno */
+    text-shadow: 3px 3px 5px rgba(255, 255, 255, 0.1); /* Ombra bianca tenue */
+}
+
+/* Menu */
+nav {
+    margin-top: 10px; /* Spazio sopra il menu */
+}
+
+.menu {
+    list-style: none; /* Rimuove i puntini della lista */
+    padding: 0; /* Nessun padding */
+    display: flex; /* Disposizione in orizzontale */
+    justify-content: center; /* Centra i link */
+    gap: 25px; /* Distanza tra i link */
+}
+
+.menu li a {
+    text-decoration: none; /* Nessuna sottolineatura */
+    color: #e2e8f0; /* Colore testo menu */
+    font-weight: 600; /* Grassetto medio */
+    transition: all 0.3s; /* Transizione morbida su hover */
+}
+
+.menu li a:hover {
+    text-decoration: underline; /* Sottolinea al passaggio del mouse */
+}
+
+/* Bottone cambia stile */
+.cambia-stile-container {
+    margin-top: 15px; /* Spazio sopra il pulsante */
+}
+
+.cambia-stile-container button {
+    padding: 10px 20px; /* Spaziatura interna */
+    background-color: #3388ff; /* Blu acceso */
+    color: white; /* Testo bianco */
+    border: none; /* Nessun bordo */
+    border-radius: 8px; /* Angoli arrotondati */
+    cursor: pointer; /* Cursore a mano */
+    font-size: 1rem; /* Dimensione del testo */
+}
+
+.cambia-stile-container button:hover {
+    background-color: #2367c7; /* Blu più scuro al passaggio */
+}
+
+/* Intro */
+.intro img {
+    display: block; /* Rende l'immagine un blocco */
+    max-width: 80%; /* Larghezza massima */
+    margin: 0 auto; /* Centra l'immagine */
+    border-radius: 12px; /* Angoli arrotondati */
+    margin-top: 20px; /* Spazio sopra */
+}
+
+.sottotitolo {
+    text-align: center; /* Centra il testo */
+    font-size: 1.8rem; /* Dimensione del sottotitolo */
+    margin-top: 20px; /* Spazio sopra */
+    color: #91d4ff; /* Azzurro chiaro */
+}
+
+.testo-intro {
+    text-align: center; /* Testo centrato */
+    margin-top: 15px; /* Spazio sopra */
+    font-size: 1.1rem; /* Dimensione del testo */
+    line-height: 1.6; /* Altezza della linea */
+    color: #d0d0d0; /* Grigio chiaro per leggibilità */
+}
+
+/* Card section */
+.card-container {
+    display: flex; /* Disposizione in flexbox */
+    justify-content: space-evenly; /* Spaziatura uniforme */
+    gap: 20px; /* Distanza tra card */
+    padding: 40px 20px; /* Spaziatura interna del contenitore */
+    flex-wrap: wrap; /* Va a capo se manca spazio */
+}
+
+.card {
+    background-color: #083f59; /* Sfondo grigio scurissimo */
+    border-radius: 12px; /* Bordo arrotondato */
+    width: 300px; /* Larghezza fissa */
+    text-align: center; /* Testo centrato */
+    padding: 20px; /* Spazio interno */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /* Ombra più scura */
+    overflow: hidden; /* Nasconde gli elementi che escono */
+}
+
+.card img {
+    width: 100%; /* Occupa tutta la card */
+    height: 180px; /* Altezza fissa */
+    object-fit: cover; /* Ritaglia l'immagine senza deformarla */
+    border-radius: 12px; /* Bordi arrotondati */
+}
+
+.card h3 {
+    margin-top: 15px; /* Spazio sopra il titolo */
+    font-size: 1.5rem; /* Dimensione del titolo */
+    color: #ffffff; /* Testo bianco/grigio */
+}
+
+.card p {
+    margin-top: 10px; /* Spazio sopra */
+    font-size: 1rem; /* Dimensione standard */
+    color: #ffffff; /* Grigio medio */
+}
+
+/* Bottone nelle card */
+.card .btn {
+    display: inline-block; /* Rende il bottone come elemento inline */
+    margin-top: 15px; /* Spazio sopra */
+    padding: 10px 20px; /* Padding interno */
+    background-color: #ffffff; /* Blu acceso */
+    color: #042445; /* Testo bianco */
+    text-decoration: none; /* Nessuna sottolineatura */
+    border-radius: 8px; /* Angoli arrotondati */
+    font-weight: 600; /* Grassetto medio */
+    transition: background-color 0.3s; /* Effetto hover morbido */
+}
+
+.card .btn:hover {
+    background-color: #90bcfa; /* Blu più scuro */
+}
+
+/* Footer */
+footer {
+    text-align: center; /* Centra il testo */
+    background-color: #001638; /* Sfondo scurissimo */
+    padding: 15px 0; /* Padding verticale */
+    font-size: 0.9rem; /* Testo leggermente più piccolo */
+    margin-top: 30px; /* Spazio sopra */
+    color: #ffffff; /* Testo bianco */
+}
+
+/* Responsività */
+@media (max-width: 768px) {
+    .card-container {
+        flex-direction: column; /* Dispone le card in verticale */
+        align-items: center; /* Centra le card */
+    }
+
+    .card {
+        width: 90%; /* Occupa il 90% dello schermo */
+        margin: 10px 0; /* Spazio sopra e sotto */
+    }
+
+    .menu {
+        flex-direction: column; /* Menu in colonna */
+        gap: 10px; /* Giorno tra i link */
+    }
+}
+
+/* Stile aggiuntivo per pagine interne */
+.contenuto-pagina {
+    padding: 30px 8%; /* Spaziatura interna */
+    max-width: 1200px; /* Larghezza massima */
+    margin: 0 auto; /* Centra il blocco */
+}
+
+/* Immagini responsive */
+.img-responsive {
+    width: 100%; /* Larghezza piena */
+    max-width: 450px; /* Limita la dimensione */
+    height: auto; /* Mantiene proporzioni */
+    display: block; /* Rende un blocco */
+    margin: 30px auto; /* Centra l'immagine */
+    border-radius: 10px; /* Angoli arrotondati */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Ombra leggera */
+}
+
+/* Permetti immagini più grandi su mobile */
+@media (max-width: 768px) {
+    .img-responsive {
+        max-width: 90%; /* Immagine più larga */
+    }
+}
+
+.titolo-pagina {
+    text-align: center; /* Testo centrato */
+    margin-bottom: 20px; /* Spazio sotto */
+}
+
+.testo {
+    line-height: 1.6; /* Altezza linee per leggibilità */
+    margin-bottom: 30px; /* Spazio sotto */
+    text-align: justify; /* Testo giustificato */
+}
+
+/* Box del form */
+.form-box {
+    background: rgb(255, 255, 255); /* Sfondo bianco */
+    max-width: 600px; /* Larghezza massima */
+    margin: 30px auto; /* Centra il form */
+    padding: 35px 40px; /* Spaziatura interna */
+    border-radius: 12px; /* Bordo arrotondato */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); /* Ombra leggera */
+}
+
+/* Elementi del form */
+form {
+    display: flex; /* Disposizione verticale */
+    flex-direction: column; /* Colonna */
+    gap: 15px; /* Spazio tra gli input */
+}
+
+form input[type="text"],
+form textarea {
+    padding: 10px 12px; /* Spaziatura interna */
+    border-radius: 8px; /* Bordo arrotondato */
+    border: 1px solid #b5c9e0; /* Bordo grigio */
+    font-size: 1rem; /* Dimensione testo */
+    width: 95%; /* Occupa quasi tutto lo spazio */
+    box-sizing: border-box; /* Include padding */
+    margin-top: 5px; /* Spazio sopra */
+}
+
+form textarea {
+    resize: vertical; /* Permette modifica altezza */
+}
+
+/* Checkbox group */
+.checkbox-group {
+    display: flex; /* Disposizione in orizzontale */
+    gap: 15px; /* Distanza tra checkbox */
+    flex-wrap: wrap; /* Va a capo */
+    margin-top: -5px; /* Compatta verticalmente */
+}
+
+/* Bottone invia */
+.btn-form {
+    width: 120px; /* Larghezza fissa */
+    padding: 10px 0; /* Spazio verticale */
+    margin-top: 10px; /* Spazio sopra */
+    align-self: center; /* Centra il bottone */
+    background-color: #005bb5; /* Blu vivo */
+    border: none; /* Nessun bordo */
+    border-radius: 8px; /* Angolo arrotondato */
+    color: white; /* Testo bianco */
+    font-weight: 600; /* Grassetto medio */
+    cursor: pointer; /* Cursore a mano */
+    transition: 0.3s; /* Effetto hover morbido */
+}
+
+.btn-form:hover {
+    background-color: #004494; /* Colore più scuro on hover */
+}
+
+/* Testo introduttivo del form */
+.form-intro {
+    text-align: center; /* Testo centrato */
+    font-size: 1.2rem; /* Dimensione del testo */
+    margin-bottom: 20px; /* Spazio sotto */
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .form-box {
+        width: 90%; /* Occupa la maggior parte dello schermo */
+        padding: 20px; /* Riduce la spaziatura */
+    }
+}
+
+/* Testo leggibile dentro la box anche in tema scuro */
+.form-box, 
+.form-box label, 
+.form-box input, 
+.form-box textarea {
+    color: #0a2540; /* Blu scuro leggibile */
+}

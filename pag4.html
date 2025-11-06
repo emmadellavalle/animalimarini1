@@ -1,0 +1,97 @@
+<!DOCTYPE html> <!-- dichiara il tipo di documento HTML5 -->
+<html lang="it"> <!-- imposta la lingua della pagina -->
+<head> <!-- sezione di intestazione del documento -->
+  <meta charset="utf-8" /> <!-- set di caratteri usato nella pagina -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" /> <!-- rende la pagina responsive -->
+  <title>Tartaruga - Animali Marini</title> <!-- titolo della scheda del browser -->
+
+  <!-- foglio di stile principale (id="tema" per eventuale cambio stile) -->
+  <link id="tema" rel="stylesheet" href="css/stile1.css"> <!-- collega il CSS -->
+
+  <!-- importazione del font "Poppins" da Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- script JavaScript per il cambio di tema e funzioni aggiuntive -->
+  <script src="js/script.js" defer></script> <!-- carica lo script esterno in modo asincrono -->
+</head>
+
+<body> <!-- inizio del corpo della pagina visibile all'utente -->
+
+  <!-- HEADER: sezione iniziale, presente in tutte le pagine -->
+  <header>
+    <h1 class="titolo">Animali Marini</h1> <!-- titolo del sito -->
+
+    <nav> <!-- menu di navigazione -->
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li> <!-- link alla pagina principale -->
+        <li><a href="pag2.html">Delfino</a></li> <!-- link alla pagina sul delfino -->
+        <li><a href="pag3.html">Polpo</a></li> <!-- link alla pagina sul polpo -->
+        <li><a href="pag4.html" class="active">Tartaruga</a></li> <!-- link attivo per la pagina corrente -->
+        <li><a href="form.html">Form</a></li> <!-- link alla pagina del form -->
+      </ul>
+    </nav>
+
+    <div class="cambia-stile-container"> <!-- contenitore del pulsante -->
+      <button type="button" onclick="cambiaStile()">Cambia stile</button> <!-- pulsante per cambiare tema -->
+    </div>
+  </header>
+
+  <!-- CONTENUTO PRINCIPALE -->
+  <main class="contenuto-pagina"> <!-- inizio del contenuto della pagina -->
+
+    <h1 class="titolo-pagina">La Tartaruga Marina</h1> <!-- titolo principale della pagina -->
+
+    <p class="testo"> <!-- paragrafo descrittivo -->
+      Le tartarughe marine sono rettili affascinanti che abitano gli oceani di tutto il mondo. Esistono attualmente sette specie riconosciute, tutte con caratteristiche uniche e adattamenti specifici all’ambiente marino.
+      <br><br> <!-- interruzione di riga per spaziatura -->
+      Nonostante trascorrano gran parte della loro vita in mare, le tartarughe marine tornano sulla terraferma solo per deporre le uova. Le femmine scavano una buca nella sabbia e depongono decine di uova, che si schiudono dopo circa due mesi. I piccoli, chiamati "neonati", iniziano così un lungo e pericoloso viaggio verso il mare.
+      <br><br>
+      Le tartarughe sono erbivore o onnivore a seconda della specie e si nutrono di alghe, meduse, crostacei o pesci. Grazie al loro ruolo ecologico, contribuiscono al mantenimento degli ecosistemi marini, come le praterie di posidonia o le barriere coralline.
+      <br><br>
+      Purtroppo, molte specie di tartarughe marine sono a rischio di estinzione a causa dell'inquinamento, della pesca accidentale, del cambiamento climatico e dell’urbanizzazione delle spiagge. Proteggere questi antichi navigatori è essenziale per la salute del nostro pianeta.
+    </p>
+
+    <div class="img-container"> <!-- contenitore per l'immagine -->
+      <img src="im/tartaruga2.jpg" alt="Tartaruga Marina" class="img-responsive"> <!-- immagine principale della tartaruga -->
+    </div>
+
+    <h2>Tre Specie Fondamentali</h2> <!-- sottotitolo della sezione successiva -->
+
+    <!-- SPECIE 1 -->
+    <h3>Tartaruga Verde - <i>Chelonia mydas</i></h3> <!-- titolo della specie -->
+    <p class="testo">
+      La tartaruga verde è una delle specie più grandi, famosa per la sua dieta prevalentemente erbivora. Vive nelle acque tropicali e subtropicali di tutto il mondo e predilige le praterie marine. È chiamata "verde" per il colore del grasso corporeo, non del carapace.
+    </p>
+    <div class="img-container">
+      <img src="im/tartarugaverde.webp" alt="Tartaruga verde" class="img-responsive"> <!-- immagine della specie -->
+    </div>
+
+    <!-- SPECIE 2 -->
+    <h3>Tartaruga Liuto - <i>Dermochelys coriacea</i></h3>
+    <p class="testo">
+      La tartaruga liuto è la più grande specie vivente: può raggiungere i 2 metri di lunghezza e superare i 600 kg di peso. A differenza delle altre tartarughe marine, ha un carapace molle, simile a un cuoio spesso. Si nutre soprattutto di meduse e può tuffarsi fino a 1000 metri di profondità.
+    </p>
+    <div class="img-container">
+      <img src="im/tartarugaliuto.jpg" alt="Tartaruga liuto" class="img-responsive">
+    </div>
+
+    <!-- SPECIE 3 -->
+    <h3>Tartaruga Caretta - <i>Caretta caretta</i></h3>
+    <p class="testo">
+      La tartaruga caretta è facilmente riconoscibile per la grande testa e le potenti mascelle. È onnivora e si ciba di molluschi, crostacei e pesci. Vive soprattutto nell'Oceano Atlantico, Mediterraneo e Pacifico ed è una delle specie più studiate e monitorate.
+    </p>
+    <div class="img-container">
+      <img src="im/tartarugacaretta.jpg" alt="Tartaruga caretta" class="img-responsive">
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    Progetto di Emma Della Valle <br> <!-- autore del progetto -->
+    Design della Comunicazione <br> <!-- corso di studi o dipartimento -->
+    A.A. 2024/2025 <!-- anno accademico -->
+  </footer>
+
+</body>
+</html>

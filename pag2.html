@@ -1,0 +1,90 @@
+<!DOCTYPE html> <!-- Dichiara il tipo di documento HTML5 -->
+<html lang="it"> <!-- Lingua impostata su italiano -->
+
+<head> <!-- Inizio dell'head: contiene metadati e link esterni -->
+    <meta charset="UTF-8"> <!-- Codifica caratteri UTF-8 per compatibilità internazionale -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Imposta la visualizzazione corretta su dispositivi mobili -->
+    <title>Il Delfino - Animali Marini</title> <!-- Titolo della pagina mostrato nella scheda del browser -->
+
+    <!-- Collegamento al foglio di stile (tema attivo) -->
+    <link id="tema" rel="stylesheet" href="css/stile1.css"> <!-- Collega il CSS principale con un id per cambio dinamico del tema -->
+
+    <!-- Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"> <!-- Importa il font Poppins da Google Fonts -->
+
+    <!-- Script tema/interattività -->
+    <script src="js/script.js" defer></script> <!-- Collega il file JavaScript per funzioni interattive (caricato dopo il parsing) -->
+</head>
+
+<body> <!-- Corpo principale della pagina -->
+
+    <!-- HEADER UGUALE ALLA HOME -->
+    <header> <!-- Sezione della testata: titolo, menu e pulsante stile -->
+        <h1 class="titolo">Animali Marini</h1> <!-- Titolo del sito, uguale in tutte le pagine -->
+
+        <nav> <!-- Sezione del menu di navigazione -->
+            <ul class="menu"> <!-- Lista dei link interni -->
+                <li><a href="index.html">Home</a></li> <!-- Link alla home -->
+                <li><a href="pag2.html" class="active">Delfino</a></li> <!-- Link alla pagina attuale con classe per evidenziarlo -->
+                <li><a href="pag3.html">Polpo</a></li> <!-- Link alla pagina del polpo -->
+                <li><a href="pag4.html">Tartaruga</a></li> <!-- Link alla pagina della tartaruga -->
+                <li><a href="form.html">Form</a></li> <!-- Link al form -->
+            </ul>
+        </nav>
+
+        <div class="cambia-stile-container"> <!-- Contenitore per il pulsante cambia tema -->
+            <button onclick="cambiaStile()">Cambia stile</button> <!-- Pulsante che attiva il cambio stile in JS -->
+        </div>
+    </header>
+
+    <!-- CONTENUTO -->
+    <main class="contenuto-pagina"> <!-- Contenitore principale del contenuto della pagina -->
+
+        <h1 class="titolo-pagina">Il Delfino</h1> <!-- Titolo della pagina -->
+
+        <p class="testo"> <!-- Paragrafo descrittivo con testo lungo -->
+            I delfini sono mammiferi marini appartenenti all’ordine dei cetacei, strettamente imparentati con le balene e le focene. Vivono in tutti i mari e oceani del mondo, dalle acque calde tropicali fino alle zone più fredde, adattandosi a diversi ambienti.
+            <br><br> <!-- A capo con spazio verticale -->
+            Sono animali sociali che vivono in gruppi chiamati branchi o scuole, spesso composti da poche decine di individui, ma in alcune specie possono arrivare anche a centinaia.
+            <br><br>
+            I delfini sono noti per la loro agilità e velocità: possono nuotare fino a 60 km/h grazie al loro corpo snello e idrodinamico. Sono animali carnivori e si nutrono principalmente di pesci e calamari, catturandoli con tecniche di caccia cooperative.
+            <br><br>
+            Una delle caratteristiche più sorprendenti è il loro sistema di ecolocalizzazione, che permette loro di orientarsi e cacciare anche in acque torbide o di notte. Attraverso una serie di clic e suoni, i delfini emettono onde sonore che rimbalzano sugli oggetti circostanti, restituendo informazioni precise sulla posizione, la forma e la dimensione di ciò che li circonda.
+            <br><br>
+            I delfini sono inoltre dotati di un cervello particolarmente sviluppato rispetto alle dimensioni del corpo, che li rende tra gli animali più intelligenti del pianeta. Questa intelligenza si manifesta in comportamenti complessi come il gioco, l’uso di strumenti, la comunicazione sofisticata e la cooperazione sociale.
+            <br><br>
+            Infine, i delfini sono mammiferi, quindi respirano aria attraverso i polmoni e devono emergere regolarmente in superficie per fare respiri tramite il loro sfiatatoio. La loro riproduzione avviene con la nascita di un solo piccolo, chiamato “cucciolo”, che viene accudito dalla madre e dal gruppo per molti mesi.
+        </p>
+
+        <img src="im/delfino2.jpg" alt="Delfino" class="img-responsive"> <!-- Immagine del delfino, responsive -->
+
+        <h2>Tre Specie Fondamentali</h2> <!-- Sottotitolo della sezione successiva -->
+
+        <h3>Delfino Comune - <i>Delphinus delphis</i></h3> <!-- Titolo specie -->
+        <p class="testo"> <!-- Descrizione della specie -->
+            Il delfino comune è diffuso in quasi tutti gli oceani temperati e tropicali e si incontra spesso vicino alle coste. È il più veloce della famiglia, capace di raggiungere i 60 km/h, e si riconosce per il corpo affusolato e il caratteristico disegno a clessidra sui fianchi. Rispetto ad altri delfini è estremamente socievole e ama nuotare accanto alle imbarcazioni.
+        </p>
+        <img src="im/delfinocomune.jpg" alt="Delfino Comune" class="img-responsive"> <!-- Immagine della specie -->
+
+        <h3>Tursiope - <i>Tursiops truncatus</i></h3> <!-- Titolo specie -->
+        <p class="testo"> <!-- Descrizione della specie -->
+            Il tursiope, protagonista di film e parchi acquatici, vive nei mari temperati e tropicali di tutto il mondo, dalle zone costiere alle lagune. Ha un corpo robusto, il muso arrotondato a “bottlenose” e una comunicazione ricca di fischi e clic. Rispetto al delfino comune è più grande e meno veloce, ma più noto per l’intelligenza e l’addestrabilità.
+        </p>
+        <img src="im/delfinotursiope.jpg" alt="Tursiope" class="img-responsive"> <!-- Immagine della specie -->
+
+        <h3>Delfino dal naso a bottiglia dell’Indo-Pacifico - <i>Tursiops aduncus</i></h3> <!-- Titolo specie -->
+        <p class="testo"> <!-- Descrizione della specie -->
+            Il delfino dal naso a bottiglia dell’Indo-Pacifico abita le coste calde dell’Oceano Indiano e del Pacifico occidentale, prediligendo acque poco profonde. È più piccolo del tursiope comune e si distingue per le macchie scure sul ventre, che diventano più evidenti con l’età. Rispetto ad altre specie, ha un forte legame con gli ambienti costieri e tende a vivere in gruppi più ristretti.
+        </p>
+        <img src="im/delfinopacifico.webp" alt="Delfino Indo-Pacifico" class="img-responsive"> <!-- Immagine della specie -->
+
+    </main>
+
+    <footer> <!-- Piè di pagina -->
+        Progetto di Emma Della Valle <!-- Nome dell’autrice -->
+        <br>Design della Comunicazione <!-- Corso di studi -->
+        <br>A.A. 2024/2025 <!-- Anno accademico -->
+    </footer>
+
+</body> <!-- Fine corpo pagina -->
+</html> <!-- Fine documento HTML -->

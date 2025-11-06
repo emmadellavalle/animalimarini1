@@ -1,0 +1,107 @@
+<!DOCTYPE html> <!-- dichiara il tipo di documento -->
+<html lang="it"> <!-- imposta la lingua del documento -->
+<head> <!-- intestazione del documento -->
+
+  <meta charset="utf-8" /> <!-- codifica dei caratteri -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" /> <!-- ottimizzazione per dispositivi mobili -->
+  <title>Polpo - Animali Marini</title> <!-- titolo della pagina (scheda browser) -->
+
+  <!-- link al foglio di stile principale -->
+  <link id="tema" rel="stylesheet" href="css/stile1.css"> <!-- stile base -->
+
+  <!-- importazione del font "Poppins" da Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- script JS collegato per la funzione cambiaStile() -->
+  <script src="js/script.js" defer></script>
+
+</head>
+
+<body> <!-- corpo della pagina -->
+
+  <!-- HEADER (testata della pagina, presente in tutte le pagine) -->
+  <header>
+    <h1 class="titolo">Animali Marini</h1> <!-- titolo del sito -->
+
+    <!-- barra di navigazione -->
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li> <!-- link alla home -->
+        <li><a href="pag2.html">Delfino</a></li> <!-- link pagina delfino -->
+        <li><a href="pag3.html" class="active">Polpo</a></li> <!-- link alla pagina corrente -->
+        <li><a href="pag4.html">Tartaruga</a></li> <!-- link pagina tartaruga -->
+        <li><a href="form.html">Form</a></li> <!-- link al form -->
+      </ul>
+    </nav>
+
+    <!-- bottone per cambiare lo stile -->
+    <div class="cambia-stile-container">
+      <button type="button" onclick="cambiaStile()">Cambia stile</button>
+    </div>
+  </header>
+
+  <!-- CONTENUTO PRINCIPALE -->
+  <main class="contenuto-pagina">
+
+    <h1 class="titolo-pagina">Il Polpo</h1> <!-- titolo della pagina -->
+
+    <!-- testo descrittivo principale -->
+    <p class="testo">
+      Il polpo è un mollusco marino appartenente alla classe dei cefalopodi, imparentato con seppie e calamari. Popola mari e oceani di quasi tutto il mondo, prediligendo fondali rocciosi o sabbiosi dove può nascondersi tra fessure e anfratti.
+      <br><br>
+      È un animale solitario, che trascorre gran parte del tempo nella propria tana, uscendo soprattutto per cacciare o esplorare l’ambiente circostante.
+      <br><br>
+      Il corpo del polpo è privo di scheletro e protetto solo da una pelle elastica e muscolosa, il che gli consente di passare attraverso aperture sorprendentemente strette. Ha otto braccia ricoperte di ventose, ciascuna capace di muoversi in modo indipendente e dotata di una sensibilità tattile e chimica straordinaria. Grazie a queste caratteristiche, il polpo può manipolare oggetti, catturare prede e persino svitare coperchi.
+      <br><br>
+      Il polpo è un predatore carnivoro che si nutre principalmente di crostacei, molluschi e piccoli pesci. Per catturare la preda, utilizza un becco robusto e spesso ricorre a una tattica di agguato. Può anche espellere una nube di inchiostro per confondere i predatori e guadagnare tempo per fuggire.
+      <br><br>
+      Una delle sue abilità più sorprendenti è la mimetizzazione: grazie a speciali cellule della pelle, chiamate cromatofori, può cambiare colore e texture in frazioni di secondo, fondendosi perfettamente con l’ambiente o comunicando con altri individui. Questa capacità lo rende uno dei maestri indiscussi dell’occultamento nel regno animale.
+      <br><br>
+      Il polpo possiede un sistema nervoso estremamente sviluppato e un’intelligenza notevole per un invertebrato, dimostrata dalla capacità di risolvere problemi, utilizzare strumenti e memorizzare soluzioni. Nonostante ciò, la sua vita è piuttosto breve: molte specie vivono solo pochi anni. La riproduzione avviene con la deposizione di migliaia di uova, che la femmina sorveglia e cura fino alla schiusa, senza nutrirsi e spesso morendo poco dopo.
+    </p>
+
+    <!-- container immagine principale -->
+    <div class="img-container">
+      <img src="im/polpo2.jpg" alt="Polpo" class="img-responsive"> <!-- immagine polpo -->
+    </div>
+
+    <h2>Tre Specie Fondamentali</h2> <!-- sottotitolo sezione -->
+
+    <!-- Polpo Comune -->
+    <h3>Polpo Comune - <i>Octopus vulgaris</i></h3>
+    <p class="testo">
+      Il polpo comune vive in quasi tutti i mari temperati e tropicali, preferendo fondali rocciosi e ricchi di anfratti dove nascondersi. Ha un corpo flessibile privo di scheletro, otto braccia ricoperte di ventose e un’intelligenza sorprendente che gli permette di risolvere problemi complessi. Rispetto ad altre specie, è un maestro del mimetismo e può cambiare colore e texture della pelle in pochi secondi.
+    </p>
+    <div class="img-container">
+      <img src="im/polpocomune.webp" alt="Polpo comune" class="img-responsive">
+    </div>
+
+    <!-- Polpo dagli anelli blu -->
+    <h3>Polpo dagli anelli blu - <i>Hapalochlaena spp.</i></h3>
+    <p class="testo">
+      Il polpo dagli anelli blu abita le acque poco profonde dell’oceano Pacifico e Indiano, soprattutto nelle barriere coralline australiane. Di piccole dimensioni ma altamente velenoso, mostra vivaci anelli blu quando si sente minacciato. A differenza di altri polpi, non si basa solo sul mimetismo per difendersi, ma possiede una tossina potente che può essere letale per l’uomo.
+    </p>
+    <div class="img-container">
+      <img src="im/polpoblu.jpg" alt="Polpo dagli anelli blu" class="img-responsive">
+    </div>
+
+    <!-- Polpo gigante del Pacifico -->
+    <h3>Polpo gigante del Pacifico - <i>Enteroctopus dofleini</i></h3>
+    <p class="testo">
+      Il polpo gigante del Pacifico è il più grande del mondo, diffuso nelle acque fredde del Nord Pacifico, dalle coste della California fino al Giappone. Può superare i 4 metri di apertura e i 50 chili di peso, ma nonostante la mole è un predatore agile e furtivo. Rispetto ai suoi parenti più piccoli, ha una vita più lunga e una forza tale da aprire conchiglie dure e persino tappi di barattolo.
+    </p>
+    <div class="img-container">
+      <img src="im/polpogigante.jpg" alt="Polpo gigante" class="img-responsive">
+    </div>
+
+  </main>
+
+  <!-- FOOTER (piè di pagina) -->
+  <footer>
+    Progetto di Emma Della Valle <br> <!-- autore del progetto -->
+    Design della Comunicazione <br> <!-- corso di studi -->
+    A.A. 2024/2025 <!-- anno accademico -->
+  </footer>
+
+</body>
+</html>
